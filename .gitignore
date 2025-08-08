@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+
+
+# Django
+*.log
+*.pot
+*.pyc
+*.pyo
+*.db
+local_settings.py
+
+# Env files
+.env
+.env.*
+
+# VSCode (optional, if you're using VSCode)
+.vscode/
+
+# MacOS system files (optional)
+.DS_Store
+
+# Migrations (optional)
+**/migrations/*.py
+**/migrations/__pycache__/
+
+# Byte-compiled files
+*.pyc
